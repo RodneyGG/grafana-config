@@ -1,0 +1,31 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: prometheus
+    static_configs:
+      - targets: ["localhost:9090"]
+
+  - job_name: loki
+    metrics_path: /metrics
+    static_configs:
+      - targets:
+          - "read:3100"
+          - "write:3100"
+          - "backend:3100"
+
+  - job_name: uptime-kuma-services
+    metrics_path: /metrics
+    basic_auth:
+      username: ""
+      password: "REPLACE_WITH_SERVICES_KUMA_API_KEY"
+    static_configs:
+      - targets: ["uptime-kuma-services:3001"]
+
+  - job_name: uptime-kuma-pcs
+    metrics_path: /metrics
+    basic_auth:
+      username: ""
+      password: "REPLACE_WITH_PCS_KUMA_API_KEY"
+    static_configs:
+      - targets: ["uptime-kuma-pcs:3001"]
