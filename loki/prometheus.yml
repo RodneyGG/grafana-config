@@ -18,7 +18,7 @@ scrape_configs:
     metrics_path: /metrics
     basic_auth:
       username: ""
-      password: "REPLACE_WITH_SERVICES_KUMA_API_KEY"
+      password: "uk1_6vAiuFJhFNaH92QKew6ZmcrloOfv5gkF5GvnwYRH"
     static_configs:
       - targets: ["uptime-kuma-services:3001"]
 
@@ -26,6 +26,6 @@ scrape_configs:
     metrics_path: /metrics
     basic_auth:
       username: ""
-      password: "REPLACE_WITH_PCS_KUMA_API_KEY"
+      password: "uk1_G8rWQhvZ2qY_IEgVd2Xr-gTvH0pCJx0ivxMCe-Z_"
     static_configs:
       - targets: ["uptime-kuma-pcs:3001"]
