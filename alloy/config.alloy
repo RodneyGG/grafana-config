@@ -31,7 +31,7 @@ loki.source.journal "read" {
   relabel_rules = loki.relabel.journal.rules
   labels = {
     job  = "systemd-journal",
-    host = "client-192-168-20-164",
+    host = "client-192-168-20-177",
   }
 }
 
